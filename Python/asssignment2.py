@@ -1,10 +1,10 @@
-"""Tname = input("Enter your name")
+Tname = input("Enter your name")
 Age = input("Enter your age")
 City = input("Enter your city")
 print(Tname)
 print(Age)
 print(City)
-print("My name is", Tname, "i am", Age, "years old and i live in the city of", City)"""
+print("My name is", Tname, "i am", Age, "years old and i live in the city of", City)
 
 x = 10
 y = 20
