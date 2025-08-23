@@ -16,8 +16,8 @@ first_number = int(input("Enter the first number: "))
 secnd_number = int(input("Enter the second number: "))
 sum = first_number + secnd_number
 difference = first_number - secnd_number
-product = first_number  secnd_number
-quotient = first_number  secnd_number
+product = first_number * secnd_number
+quotient = first_number / secnd_number
 print(sum)
 print(difference)
 print(product)  
